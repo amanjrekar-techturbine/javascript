@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#wrapper {
+    background: #a300ff;
+    width: 40%;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+#wrapper #screen {
+    border: 5px solid white;
+    border-radius: 10px;
+    padding: 17px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+.bg-red {
+    background-color: red;
+}
+
+.bg-green{
+    background-color: green;
+}
+
+.bg-gray{
+    background-color: gray;
+}
+
+.red{
+    color: red;
+}
+
+.green{
+    color: green;
+}
+.gray{
+    color: gray;
+}
+
+#wrapper #result {
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+
+}
+
+#wrapper #screen #computer_choice {
+    font-size: 116px;
+}
+
+#wrapper .buttons {
+    border: 2px solid white;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    padding: 14px;
+    border-radius: 10px;
+}
+
+#wrapper .buttons button {
+    font-size: 50px;
+    padding: 10px 23px;
+    cursor: pointer;
+}
+
+#wrapper #score {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    /* padding: 20px; */
+}
+
+#wrapper #score div {
+    background: white;
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+    border-radius: 10px;
+}
